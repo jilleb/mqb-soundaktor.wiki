@@ -20,7 +20,7 @@ Seriously, don't try this.
 ***
 
 # Internal soundaktor firmwares 
-The following firmwares are specically for xxx-xxx-159 hardware.
+The following firmwares are specically for xxx-xxx-159 hardware. Other names for this system are: Soundaktor, internal sound actuator.
 
 
 | Firmware name | Internal filename | Generation | Description&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Download |
@@ -55,7 +55,7 @@ The following firmwares are specically for xxx-xxx-159 hardware.
 
 
 # External soundbooster firmwares 
-The following firmwares are specically for xxx-xxx-160 hardware.
+The following firmwares are specically for xxx-xxx-160 hardware. Other names for this system are: AGA, active exhaust system, soundbooster, actuator for exterior noise.
 
 | Firmware name | Internal filename | Generation | Description | Download |
 | :---         |     ---:      |   ---: |        ---: |          ---: |
