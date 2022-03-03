@@ -1,6 +1,22 @@
 The following firmwares are unlocked and can be used on all engines and VINs.
 
-Note: Results may vary, each firmware has their own specific driving profile setup, so it could happen that your cars' Sport setting will trigger the Comfort sound on the soundaktor. Also, some firmwares are made for Diesel Engines, while others were made originally for Gasoline. This could mean a Diesel-specific firmware could sound strange when installed with a Gasoline engine.
+Note: Results may vary, each firmware has their own specific driving profile setup, so it could happen that your cars' Sport setting will trigger the Comfort sound on the soundaktor. Also, some firmwares were originally made for Diesel Engines, while others were made originally for Gasoline. This could mean a Diesel-specific firmware could sound strange when installed with a Gasoline engine.
+
+# Warning
+Only flash firmware which is compatible with your unit. The following wrong combinations will brick your hardware:
+* Flashing xxx-xxx-159 firmware onto xxx-xxx-160 hardware
+* Flashing xxx-xxx-160 firmware onto xxx-xxx-159 hardware
+* Flashing Gen 2.0 firmware on Gen 2.5 hardware
+* Flashing Gen 2.5 firmware on Gen 2.0 hardware.
+
+Seriously, don't try this. 
+
+
+***
+
+# Internal soundaktor firmwares 
+The following firmwares are specically for xxx-xxx-159 hardware.
+
 
 | Firmware name | Internal filename | Generation | Description | Download |
 | :---         |     ---:      |   ---: |        ---: |          ---: |
@@ -26,6 +42,24 @@ Note: Results may vary, each firmware has their own specific driving profile set
 |FL_8W0907159D__0006.odx	| Z011_RS4_RS5_L0R_Serie_FW0219 | 2.0 | Sounds like a big V8 in Sport. In Normal mode it becomes very high-pitched V10-like above 3500RPM| |
 |FL_8W0907159E__0007.odx	| Z101_LL_Abstellen_Ueberhoehung_FW0219 | 2.0 | | |
 |FL_8W0907159F__0005.odx	| Z638_RL_Abstellen_Brummen_FW0219 | 2.0 | | |
+|FL_4ML907159B__0004.odx ||2.5|| |
+|FL_4ML907159C__0005.odx ||2.5|| |
+|FL_5FE907159___0001.odx ||2.5|| |
+|FL_5FF907159C__0001.odx ||2.5|| |
+|FL_5FF907159___0002.odx ||2.5|| |
+|FL_8S0907159F__0002.odx ||2.5|| |
+
+
+# External soundbooster firmwares 
+The following firmwares are specically for xxx-xxx-160 hardware.
+
+| Firmware name | Internal filename | Generation | Description | Download |
+| :---         |     ---:      |   ---: |        ---: |          ---: |
 |FL_8W0907160___0001.odx	| Z018_BasisX108_0Serie_FW0219 | 2.0 | | |
 |FL_565907160A__0005.odx	| 0005_FW0219_Kodiaq_176kW_KD_ohne_Schalt | 2.0 | | |
 |FL_4G0907160B__0007.odx	| 0001_mit_Fw_0005 | 2.0 | | |
+|FL_4K0907160A__0002.odx ||2.5|| |
+|FL_4K0907160B__0001.frf ||2.5|| |
+|FL_4M0907160A__0002.odx ||2.5|| |
+|FL_4M8907160A__0002.odx ||2.5|| |
+|FL_80A907160A__0002.odx ||2.5|| |
