@@ -1,5 +1,31 @@
 The following firmwares are unlocked and can be used on all engines and VINs.
 
-Note: Results may vary, each firmware has their own specific driving profile setup, so it could happen that your cars' Sport setting will trigger the Comfort sound on the soundaktor. 
+Note: Results may vary, each firmware has their own specific driving profile setup, so it could happen that your cars' Sport setting will trigger the Comfort sound on the soundaktor. Also, some firmwares are made for Diesel Engines, while others were made originally for Gasoline. This could mean a Diesel-specific firmware could sound strange when installed with a Gasoline engine.
 
-<table with firmwares will be here>
+| Firmware name | Internal filename | Generation | Description | Download |
+| :---         |     ---:      |   ---: |        ---: |          ---: |
+|FL_12E035335B__0006.odx	| 0001_VKM | 2.0 | | |
+|FL_3G0907159___0006.odx	| 0001_GTE_23_07_2015 | 2.0 | | |
+|FL_4G0907159B__0002.odx	| Z301_KW47_SoFa_49_11_0003_V084_korrigiert | 2.0 | | |
+|FL_4G0907159B__0010.odx	| Z321_KW09_anti_ploepp_presse | 2.0 | | |
+|FL_5E0907159___0003.odx	| 0003_Skoda_RS_Off_ECO | 2.0 | Very loud, but not a very refined engine sound.| |
+|FL_5F0907159___Z001.odx	| Z001_Diesel_Z001 | 2.0 | | |
+|FL_5F0907159A__0002.odx	| 0023_SoFa_49_11 | 2.0 | | |
+|FL_5F0907159B__0001.odx	| 0001_Liberacion | 2.0 | | |
+|FL_5F0907159B__0003.odx	| 0003_AGCC | 2.0 | | |
+|FL_5F0907159B__0004.odx	| 0004_Test | 2.0 | | |
+|FL_5F0907159C__0001.odx	| 0001_AGA_ROBUST | 2.0 | | |
+|FL_5F0907159D__0001.odx	| 0023_SE372_OPF | 2.0 | | |
+|FL_5F0907159E__0001.odx	| 0001_SE370_OPF | 2.0 | | |
+|FL_5G0907159___0014.odx	| 0001_GTD_GTI_19_12_2013 | 2.0 | | |
+|FL_8K0907159___0005.odx	| 0005_Z01_Z10_110601_GH_Master | 2.0 | | |
+|FL_8S0907159___0004.odx	| Z933_Anpassung_TTR | 2.0 | Sounds like a turbo V6. Sport profile is slightly louder than Normal.| |
+|FL_8S0907159A__0005.odx	| Z645_TTS_vGain2inComfort | 2.0 | | |
+|FL_8W0907159___0002.odx	| Z501_nur_LL_FW0219 | 2.0 | | |
+|FL_8W0907159___0003.odx	| Z502_nur_LL_ehemals_Y002_FW0219 | 2.0 | | |
+|FL_8W0907159D__0006.odx	| Z011_RS4_RS5_L0R_Serie_FW0219 | 2.0 | Sounds like a big V8 in Sport. In Normal mode it becomes very high-pitched V10-like above 3500RPM| |
+|FL_8W0907159E__0007.odx	| Z101_LL_Abstellen_Ueberhoehung_FW0219 | 2.0 | | |
+|FL_8W0907159F__0005.odx	| Z638_RL_Abstellen_Brummen_FW0219 | 2.0 | | |
+|FL_8W0907160___0001.odx	| Z018_BasisX108_0Serie_FW0219 | 2.0 | | |
+|FL_565907160A__0005.odx	| 0005_FW0219_Kodiaq_176kW_KD_ohne_Schalt | 2.0 | | |
+|FL_4G0907160B__0007.odx	| 0001_mit_Fw_0005 | 2.0 | | |
