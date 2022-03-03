@@ -20,7 +20,6 @@ The following firmwares are specically for xxx-xxx-159 hardware.
 
 | Firmware name | Internal filename | Generation | Description | Download |
 | :---         |     ---:      |   ---: |        ---: |          ---: |
-|FL_12E035335B__0006.odx	| 0001_VKM | 2.0 | | |
 |FL_3G0907159___0006.odx	| 0001_GTE_23_07_2015 | 2.0 | | |
 |FL_4G0907159B__0002.odx	| Z301_KW47_SoFa_49_11_0003_V084_korrigiert | 2.0 | | |
 |FL_4G0907159B__0010.odx	| Z321_KW09_anti_ploepp_presse | 2.0 | | |
@@ -39,7 +38,7 @@ The following firmwares are specically for xxx-xxx-159 hardware.
 |FL_8S0907159A__0005.odx	| Z645_TTS_vGain2inComfort | 2.0 | | |
 |FL_8W0907159___0002.odx	| Z501_nur_LL_FW0219 | 2.0 | | |
 |FL_8W0907159___0003.odx	| Z502_nur_LL_ehemals_Y002_FW0219 | 2.0 | | |
-|FL_8W0907159D__0006.odx	| Z011_RS4_RS5_L0R_Serie_FW0219 | 2.0 | Sounds like a big V8 in Sport. In Normal mode it becomes very high-pitched V10-like above 3500RPM| |
+|FL_8W0907159D__0006.odx	| Z011_RS4_RS5_L0R_Serie_FW0219 | 2.0 | Sounds like a big V8 in Sport. In Normal mode it becomes very high-pitched V10-like above 3500RPM. Eco has a slight rumble| |
 |FL_8W0907159E__0007.odx	| Z101_LL_Abstellen_Ueberhoehung_FW0219 | 2.0 | | |
 |FL_8W0907159F__0005.odx	| Z638_RL_Abstellen_Brummen_FW0219 | 2.0 | | |
 |FL_4ML907159B__0004.odx ||2.5|| |
@@ -55,9 +54,9 @@ The following firmwares are specically for xxx-xxx-160 hardware.
 
 | Firmware name | Internal filename | Generation | Description | Download |
 | :---         |     ---:      |   ---: |        ---: |          ---: |
-|FL_8W0907160___0001.odx	| Z018_BasisX108_0Serie_FW0219 | 2.0 | | |
-|FL_565907160A__0005.odx	| 0005_FW0219_Kodiaq_176kW_KD_ohne_Schalt | 2.0 | | |
-|FL_4G0907160B__0007.odx	| 0001_mit_Fw_0005 | 2.0 | | |
+|FL_8W0907160___0001.odx	| Z018_BasisX108_0Serie_FW0219 | 2.0 | Sounds like a V8 with a forceful rumble.| |
+|FL_565907160A__0005.odx	| 0005_FW0219_Kodiaq_176kW_KD_ohne_Schalt | 2.0 | Sounds raw and quite realistic| |
+|FL_4G0907160B__0007.odx	| 0001_mit_Fw_0005 | 2.0 | Pitch goes high above 2500RPM, doesn't sound too good.| |
 |FL_4K0907160A__0002.odx ||2.5|| |
 |FL_4K0907160B__0001.frf ||2.5|| |
 |FL_4M0907160A__0002.odx ||2.5|| |
