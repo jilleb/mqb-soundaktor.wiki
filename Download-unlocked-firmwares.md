@@ -1,6 +1,6 @@
 The following firmwares are unlocked and can be used on all engines and VINs.
 
-Note: Results may vary, each firmware has their own specific driving profile setup, so it could happen that your cars' Sport setting will trigger the Comfort sound on the soundaktor. Also, some firmwares were originally made for Diesel Engines, while others were made originally for Gasoline. This could mean a Diesel-specific firmware could sound strange when installed with a Gasoline engine.
+Results may vary when flashing these. Each firmware has their own specific driving profile setup, so it could happen that your cars' Sport setting will trigger the Comfort sound on the soundaktor. Also, some firmwares were originally made for Diesel Engines, while others were made originally for Gasoline. This could mean a Diesel-specific firmware could sound strange when installed with a Gasoline engine.
 
 # Warning
 Only flash firmware which is compatible with your unit. The following wrong combinations will brick your hardware:
