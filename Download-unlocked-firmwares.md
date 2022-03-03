@@ -2,6 +2,11 @@ The following firmwares are unlocked and can be used on all engines and VINs.
 
 Results may vary when flashing these. Each firmware has their own specific driving profile setup, so it could happen that your cars' Sport setting will trigger the Comfort sound on the soundaktor. Also, some firmwares were originally made for Diesel Engines, while others were made originally for Gasoline. This could mean a Diesel-specific firmware could sound strange when installed with a Gasoline engine.
 
+Some firmwares have several different profiles inside. For instance to serve a sporty and less sporty model or differentiate between diesel and gasoline. Originally, from the factory, a VIN-mask and specific engine code determines which of the profiles are used. Since all the firmwares below are unlocked for all VINs and engines, these specific multi-profile firmwares are split to multiple files. 
+
+Feel free to test them all! You'll be amazed by the difference in sound and driving experience.
+
+
 # Warning
 Only flash firmware which is compatible with your unit. The following wrong combinations will brick your hardware:
 * Flashing xxx-xxx-159 firmware onto xxx-xxx-160 hardware
@@ -18,7 +23,7 @@ Seriously, don't try this.
 The following firmwares are specically for xxx-xxx-159 hardware.
 
 
-| Firmware name | Internal filename | Generation | Description | Download |
+| Firmware name | Internal filename | Generation | Description&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Download |
 | :---         |     ---:      |   ---: |        ---: |          ---: |
 |FL_3G0907159___0006.odx	| 0001_GTE_23_07_2015 | 2.0 | | |
 |FL_4G0907159B__0002.odx	| Z301_KW47_SoFa_49_11_0003_V084_korrigiert | 2.0 | | |
