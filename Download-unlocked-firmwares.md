@@ -25,9 +25,9 @@ The following firmwares are specically for xxx-xxx-159 hardware. Other names for
 
 | Firmware name | Internal filename | Generation | Description&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Download |
 | :---         |     ---:      |   ---: |        ---: |          ---: |
-|FL_3G0907159___0006.odx	| 0001_GTE_23_07_2015 | 2.0 | | |
-|FL_4G0907159B__0002.odx	| Z301_KW47_SoFa_49_11_0003_V084_korrigiert | 2.0 | | |
-|FL_4G0907159B__0010.odx	| Z321_KW09_anti_ploepp_presse | 2.0 | | |
+|FL_3G0907159___0006.odx	| 0001_GTE_23_07_2015 | 2.0 | | [Download 1](https://raw.githubusercontent.com/jilleb/mqb-soundaktor/main/Firmwares/FL_3G0907159___0006_UNLOCKED_1.odx) [Download 2](https://raw.githubusercontent.com/jilleb/mqb-soundaktor/main/Firmwares/FL_3G0907159___0006_UNLOCKED_2.odx) [Download 3](https://raw.githubusercontent.com/jilleb/mqb-soundaktor/main/Firmwares/FL_3G0907159___0006_UNLOCKED_3.odx)|
+|FL_4G0907159B__0002.odx	| Z301_KW47_SoFa_49_11_0003_V084_korrigiert | 2.0 | | [Download](https://raw.githubusercontent.com/jilleb/mqb-soundaktor/main/Firmwares/FL_4G0907159B__0002_UNLOCKED.odx)|
+|FL_4G0907159B__0010.odx	| Z321_KW09_anti_ploepp_presse | 2.0 | | [Download](https://raw.githubusercontent.com/jilleb/mqb-soundaktor/main/Firmwares/FL_4G0907159B__0010_UNLOCKED.odx)|
 |FL_5E0907159___0003.odx	| 0003_Skoda_RS_Off_ECO | 2.0 | Very loud, but not a very refined engine sound.| |
 |FL_5F0907159___Z001.odx	| Z001_Diesel_Z001 | 2.0 | | |
 |FL_5F0907159A__0002.odx	| 0023_SoFa_49_11 | 2.0 | | |
