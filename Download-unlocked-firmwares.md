@@ -34,7 +34,7 @@ The following firmwares are specically for xxx-xxx-159 hardware. Other names for
 |FL_5F0907159B__0001.odx	| 0001_Liberacion | 2.0 | | |
 |FL_5F0907159B__0003.odx	| 0003_AGCC | 2.0 | | |
 |FL_5F0907159B__0004.odx	| 0004_Test | 2.0 | | |
-|FL_5F0907159C__0001.odx	| 0001_AGA_ROBUST | 2.0 | | |
+|FL_5F0907159C__0001.odx	| 0001_AGA_ROBUST | 2.0 | |[Download](https://raw.githubusercontent.com/jilleb/mqb-soundaktor/main/Firmwares/FL_5F0907159C__0001_UNLOCKED.odx) |
 |FL_5F0907159D__0001.odx	| 0023_SE372_OPF | 2.0 | | |
 |FL_5F0907159E__0001.odx	| 0001_SE370_OPF | 2.0 | | |
 |FL_5G0907159___0014.odx	| 0001_GTD_GTI_19_12_2013 | 2.0 | | |
@@ -60,8 +60,8 @@ The following firmwares are specically for xxx-xxx-160 hardware. Other names for
 | Firmware name | Internal filename | Generation | Description | Download |
 | :---         |     ---:      |   ---: |        ---: |          ---: |
 |FL_8W0907160___0001.odx	| Z018_BasisX108_0Serie_FW0219 | 2.0 | Sounds like a V8 with a forceful rumble.| |
-|FL_565907160A__0005.odx	| 0005_FW0219_Kodiaq_176kW_KD_ohne_Schalt | 2.0 | Sounds raw and quite realistic| |
-|FL_4G0907160B__0007.odx	| 0001_mit_Fw_0005 | 2.0 | Pitch goes high above 2500RPM, doesn't sound too good.| |
+|FL_565907160A__0005.odx	| 0005_FW0219_Kodiaq_176kW_KD_ohne_Schalt | 2.0 | Sounds raw and quite realistic| [Download](https://raw.githubusercontent.com/jilleb/mqb-soundaktor/main/Firmwares/FL_565907160A__0005_UNLOCKED.odx)|
+|FL_4G0907160B__0007.odx	| 0001_mit_Fw_0005 | 2.0 | Pitch goes high above 2500RPM, doesn't sound too good.| [Download](https://raw.githubusercontent.com/jilleb/mqb-soundaktor/main/Firmwares/FL_4G0907160B__0007_UNLOCKED.odx) |
 |FL_4K0907160A__0002.odx ||2.5|| |
 |FL_4K0907160B__0001.frf ||2.5|| |
 |FL_4M0907160A__0002.odx ||2.5|| |
