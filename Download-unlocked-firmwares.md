@@ -39,7 +39,7 @@ The following firmwares are specically for xxx-xxx-159 hardware. Other names for
 |FL_5F0907159E__0001.odx	| 0001_SE370_OPF | 2.0 | | |
 |FL_5G0907159___0014.odx	| 0001_GTD_GTI_19_12_2013 | 2.0 | | |
 |FL_8K0907159___0005.odx	| 0005_Z01_Z10_110601_GH_Master | 2.0 | | |
-|FL_8S0907159___0004.odx	| Z933_Anpassung_TTR | 2.0 | Sounds like a turbo V6. Sport profile is slightly louder than Normal.| |
+|FL_8S0907159___0004.odx	| Z933_Anpassung_TTR | 2.0 | Sounds like a turbo V6. Sport profile is slightly louder than Normal.|  [Download 1](https://raw.githubusercontent.com/jilleb/mqb-soundaktor/main/Firmwares/FL_8S0907159___0004_UNLOCKED_1.odx) [Download 2](https://raw.githubusercontent.com/jilleb/mqb-soundaktor/main/Firmwares/FL_8S0907159___0004_UNLOCKED_2.odx) [Download 3](https://raw.githubusercontent.com/jilleb/mqb-soundaktor/main/Firmwares/FL_8S0907159___0004_UNLOCKED_3.odx)|
 |FL_8S0907159A__0005.odx	| Z645_TTS_vGain2inComfort | 2.0 | | |
 |FL_8W0907159___0002.odx	| Z501_nur_LL_FW0219 | 2.0 | | |
 |FL_8W0907159___0003.odx	| Z502_nur_LL_ehemals_Y002_FW0219 | 2.0 | | |
