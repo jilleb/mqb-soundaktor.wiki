@@ -23,8 +23,8 @@ Seriously, don't try this.
 The following firmwares are specically for xxx-xxx-159 hardware, the A9 module. Other names for this system are: Soundaktor, internal sound actuator.
 
 
-| Firmware name | Internal filename | Generation | Description&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Download &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;|
-| :---         |     ---:      |   ---: |        ---: |          ---: |
+| Firmware name | Internal filename | Generation | Description &nbsp; &nbsp; &nbsp; | Download &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;|
+| :---         |     ---:      |   ---: |        --- |          --- |
 |FL_3G0907159___0006.odx	| 0001_GTE_23_07_2015 | 2.0 | VW Golf GTE | [Download 1](https://raw.githubusercontent.com/jilleb/mqb-soundaktor/main/Firmwares/FL_3G0907159___0006_UNLOCKED_1.odx) [Download 2](https://raw.githubusercontent.com/jilleb/mqb-soundaktor/main/Firmwares/FL_3G0907159___0006_UNLOCKED_2.odx) [Download 3](https://raw.githubusercontent.com/jilleb/mqb-soundaktor/main/Firmwares/FL_3G0907159___0006_UNLOCKED_3.odx)|
 |FL_4G0907159B__0002.odx	| Z301 KW47 SoFa 49_11_0003 V084_korrigiert | 2.0 | | [Download](https://raw.githubusercontent.com/jilleb/mqb-soundaktor/main/Firmwares/FL_4G0907159B__0002_UNLOCKED.odx)|
 |FL_4G0907159B__0010.odx	| Z321_KW09_anti_ploepp_presse | 2.0 | | [Download](https://raw.githubusercontent.com/jilleb/mqb-soundaktor/main/Firmwares/FL_4G0907159B__0010_UNLOCKED.odx)|
@@ -38,8 +38,8 @@ The following firmwares are specically for xxx-xxx-159 hardware, the A9 module. 
 |FL_5G0907159___0014.odx	| 0001_GTD_GTI_19_12_2013 | 2.0 | VW Golf GTD/GTI | [Download 1](https://raw.githubusercontent.com/jilleb/mqb-soundaktor/main/Firmwares/FL_5G0907159___0014_UNLOCKED_1.odx) [Download 2](https://raw.githubusercontent.com/jilleb/mqb-soundaktor/main/Firmwares/FL_5G0907159___0014_UNLOCKED_2.odx) [Download 3](https://raw.githubusercontent.com/jilleb/mqb-soundaktor/main/Firmwares/FL_5G0907159___0014_UNLOCKED_3.odx)|
 |FL_8K0907159___0005.odx	| 0005_Z01_Z10_110601_GH_Master | 2.0 | | [Download 1](https://raw.githubusercontent.com/jilleb/mqb-soundaktor/main/Firmwares/FL_8K0907159___0005_UNLOCKED_1.odx) [Download 2](https://raw.githubusercontent.com/jilleb/mqb-soundaktor/main/Firmwares/FL_8K0907159___0005_UNLOCKED_2.odx) [Download 3](https://raw.githubusercontent.com/jilleb/mqb-soundaktor/main/Firmwares/FL_8K0907159___0005_UNLOCKED_3.odx)|
 |FL_8S0907159___0004.odx	| Z933_Anpassung_TTR | 2.0 | Audi TTR-S. Sounds like a turbo V6. Sport profile is slightly louder than Normal.|  [Download 1](https://raw.githubusercontent.com/jilleb/mqb-soundaktor/main/Firmwares/FL_8S0907159___0004_UNLOCKED_1.odx) [Download 2](https://raw.githubusercontent.com/jilleb/mqb-soundaktor/main/Firmwares/FL_8S0907159___0004_UNLOCKED_2.odx) [Download 3](https://raw.githubusercontent.com/jilleb/mqb-soundaktor/main/Firmwares/FL_8S0907159___0004_UNLOCKED_3.odx)|
-|FL_8S0907159A__0005.odx	| Z645_TTS_vGain2inComfort | 2.0 | Audi TT-S.| |
-|FL_8W0907159___0002.odx	| Z501_nur_LL_FW0219 | 2.0 | | |
+|FL_8S0907159A__0005.odx	| Z645_TTS_vGain2inComfort | 2.0 | Audi TT-S.| [Download](https://raw.githubusercontent.com/jilleb/mqb-soundaktor/main/Firmwares/FL_8S0907159A__0005_UNLOCKED.odx)|
+|FL_8W0907159___0002.odx	| Z501_nur_LL_FW0219 | 2.0 | | [Download 1](https://raw.githubusercontent.com/jilleb/mqb-soundaktor/main/Firmwares/FL_8W0907159___0002_UNLOCKED_1.odx) [Download 2](https://raw.githubusercontent.com/jilleb/mqb-soundaktor/main/Firmwares/FL_8W0907159___0002_UNLOCKED_2.odx)|
 |FL_8W0907159___0003.odx	| Z502_nur_LL_ehemals_Y002_FW0219 | 2.0 | | |
 |FL_8W0907159D__0006.odx	| Z011_RS4_RS5_L0R_Serie_FW0219 | 2.0 | Audi RS4/RS5. Sounds like a big V8 in Sport. In Normal mode it becomes very high-pitched V10-like above 3500RPM. Eco has a slight rumble| [Download](https://raw.githubusercontent.com/jilleb/mqb-soundaktor/main/Firmwares/FL_8W0907159D__0006_UNLOCKED.odx)|
 |FL_8W0907159E__0007.odx	| Z101_LL_Abstellen_Ueberhoehung_FW0219 | 2.0 | | [Download 1](https://raw.githubusercontent.com/jilleb/mqb-soundaktor/main/Firmwares/FL_8W0907159E__0007_UNLOCKED_1.odx) [Download 2](https://raw.githubusercontent.com/jilleb/mqb-soundaktor/main/Firmwares/FL_8W0907159E__0007_UNLOCKED_2.odx)|
@@ -68,4 +68,4 @@ The following firmwares are specically for xxx-xxx-160 hardware, the C0 module. 
 
 
 # How to flash
-Use VCP or ODIS to flash the firmware.
+Use VCP or ODIS to flash the firmware. Check if there are any error codes after flashing. If there are any, please create an issue here: [Issue section](https://github.com/jilleb/mqb-soundaktor/issues), where you describe which firmware gave you what error on which car.
