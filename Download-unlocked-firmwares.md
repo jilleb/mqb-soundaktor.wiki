@@ -19,7 +19,14 @@ Seriously, don't try this.
 
 ***
 
-# Internal soundaktor firmwares 
+# Downloads
+All the files are free for downloading. However, you can always buy me a cup of coffee by clicking this link:
+
+<a href="https://www.buymeacoffee.com/jille" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="41" width="174"></a>
+
+
+
+## Internal soundaktor firmwares 
 The following firmwares are specically for xxx-xxx-159 hardware, the A9 module. Other names for this system are: Soundaktor, internal sound actuator.
 | File                                     | Gen | Internal filename                            | Car                   | Engine type | Max Speed | Max RPM | Tested? | Sample rate | Comfort | Normal | Sport | Offroad | Eco | Race | GTE | Review                                                                                                                      | Download                                                                                                                      |
 | ---------------------------------------- | --- | -------------------------------------------- | --------------------- | ----------- | --------- | ------- | ------- | ----------- | ------- | ------ | ----- | ------- | --- | ---- | --- | --------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
@@ -57,7 +64,7 @@ The following firmwares are specically for xxx-xxx-159 hardware, the A9 module. 
 | FL\_8W0907159F\_\_0005\_UNLOCKED\_1.odx  | 2.0 | Z638\_RL\_Abstellen\_Brummen\_FW0219         | Audi S4               | 3.0l        | 326,39    | 8150    |         | 512         | 3       | 2      | 1     | x       | 3   | x    | x   |                                                                                                                             | [download](https://raw.githubusercontent.com/jilleb/mqb-soundaktor/main/Firmwares/FL\_8W0907159F\_\_0005\_UNLOCKED\_1.odx)  |
 | FL\_8W0907159F\_\_0005\_UNLOCKED\_2.odx  | 2.0 | Z638\_RL\_Abstellen\_Brummen\_FW0219         | Audi S4               | 2.0l        | 326,39    | 8150    |         | 512         | 6       | 5      | 4     | x       | 6   | x    | x   |                                                                                                                             | [download](https://raw.githubusercontent.com/jilleb/mqb-soundaktor/main/Firmwares/FL\_8W0907159F\_\_0005\_UNLOCKED\_2.odx)  |
 
-# External soundbooster firmwares 
+## External soundbooster firmwares 
 The following firmwares are specically for xxx-xxx-160 hardware, the C0 module. Other names for this system are: AGA, active exhaust system, soundbooster, actuator for exterior noise.
 
 | File                                  | Gen | Internal filename                             | Car          | Engine type | Max Speed | Max RPM | Tested? | Sample rate | Comfort | Normal | Sport | Offroad | Eco | Race | GTE | Review                                                 | Download                                                                                                                   |
