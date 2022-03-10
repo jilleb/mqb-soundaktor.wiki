@@ -66,14 +66,18 @@ The following firmwares are specically for xxx-xxx-160 hardware, the C0 module. 
 | FL\_565907160A\_\_0005\_UNLOCKED.odx  | 2.0 | 0005\_FW0219\_Kodiaq\_176kW\_KD\_ohne\_Schalt | Skoda Kodiaq | 2.0 Diesel  | 220       | 8150    | OK      | 2048        | 4       | 1      | 2     | 8       | 8   | x    | 8   | Sounds raw and quite realistic. Quiet in Eco.          | [download](https://raw.githubusercontent.com/jilleb/mqb-soundaktor/main/Firmwares/FL\_565907160A\_\_0005\_UNLOCKED.odx)  |
 | FL\_8W0907160\_\_\_0001\_UNLOCKED.odx | 2.0 | Z018\_BasisX108\_0Serie\_FW0219               | Audi         | 3.5l        | 326,39    | 8150    |         | 1024        | 1       | 2      | 3     | 1       | 1   | 1    | 1   | Sounds like a V8 with a forceful rumble.               | [download](https://raw.githubusercontent.com/jilleb/mqb-soundaktor/main/Firmwares/FL\_8W0907160\_\_\_0001\_UNLOCKED.odx) |
 
-* How to read the table
-File: Filename of the flashfile
-Generation: What generation it is. 2 or 2.5
-Internal filename: The filename written in the datafile, by the manufacturer. It has some details about the original usage of the file.
-Car: What car was it originally used on. This is a guesstimate.
-Engine type: What engine was it originally used on. This is a guesstimate. It can help to determine if it's made for diesel or gasoline.
-Max speed: the maximum speed configured inside the file.
-Max RPM: The maximum RPM configured inside the file.
+## How to read the table
+* File: Filename of the flashfile
+* Generation: What generation it is. 2 or 2.5
+* Internal filename: The filename written in the datafile, by the manufacturer. It has some details about the original usage of the file.
+* Car: What car was it originally used on. This is a guesstimate.
+* Engine type: What engine was it originally used on. This is a guesstimate. It can help to determine if it's made for diesel or gasoline.
+* Max speed: the maximum speed configured inside the file.
+* Max RPM: The maximum RPM configured inside the file.
+* Tested: Did I test it on my car and did it work? See Review for additional details.
+* Sample rate: higher = more defined sound, lower = less defined.
+* Comfort/Normal/Sport/Offroad/Eco/Race/GTE: Shows whether or not this driving profile is configured within the file. There are multiple different maps available that can be chosen from. A profile with the same number as the other profile will sound the same. When there's an X, it's not configured at all.
+* Review: How I describe the sound after testing. 
 
 
 
