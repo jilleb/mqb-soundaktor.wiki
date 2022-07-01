@@ -103,6 +103,8 @@ The following firmwares are specically for xxx-xxx-160 hardware, the C0 module. 
 * Sample rate: higher = more defined sound, lower = less defined.
 * Comfort/Normal/Sport/Offroad/Eco/Race/GTE: Shows whether or not this driving profile is configured within the file. There are multiple different maps available that can be chosen from. A profile with the same number as the other profile will sound the same. When there's an X, it's not configured at all.
 * Review: How I describe the sound after testing. 
+* Files with _1, _2, _3 behind it are the same firmware, but using different tables inside the firmware for each profile and they will sound different.
+* Files with _NOFPA have a Sport or Race profile set as Default profile, which makes them work on cars that don't have a driving profile switch.
 
 
 
